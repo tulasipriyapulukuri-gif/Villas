@@ -1,16 +1,38 @@
-header{
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+.top-bar{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 8px 50px;
+    font-size: 13px;
+    border-bottom: 1px solid rgb(225, 223, 223);
 }
-header nav{
-    flex: 1;
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
 }
-header nav a{
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+.nav-links{
+    list-style: none;
     display: flex;
     gap: 30px;
-    justify-content: space-between;
-    align-items: center;
 
-
+}
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
 }
